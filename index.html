@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para ti ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="hearts"></div>
+
+<div class="container">
+
+  <!-- Pantalla 1 -->
+  <section class="screen active" id="s1">
+    <h1>Tengo algo para ti... 💌</h1>
+    <button onclick="next(2)">Abrir</button>
+  </section>
+
+  <!-- Pantalla 2 -->
+  <section class="screen" id="s2">
+    <h2>¿Quieres ver mi carta? </h2>
+
+    <div class="btn-group">
+      <button onclick="next(3)">Sí 💖</button>
+      <button id="noBtn">No 😈</button>
+    </div>
+  </section>
+
+  <!-- Pantalla 3 -->
+  <section class="screen" id="s3">
+    <h1 class="glow">OlaAaAa amorcito </h1>
+
+    <button onclick="playMusic()">🎵 Escuchar canción</button>
+    <button onclick="next(4)">Continuar ⇢</button>
+  </section>
+
+  <!-- Pantalla 4 -->
+  <section class="screen" id="s4">
+    <p>Pa ti jijiji... 💖</p>
+    <button onclick="next(5)">Continuar ⇢</button>
+  </section>
+
+  <!-- Carta -->
+  <section class="screen carta" id="s5">
+    <h1>Para ti 💌</h1>
+
+    <p class="mensaje">
+      ola amorcitoooooa kjhasdkj<br><br>
+      TeAm0 muchO0O0Te, me encantan tus ojitos, tus locuras,<br>
+      tus besitos y cada momento contigo <br><br>
+      Eres lo mejor que tengo 
+    </p>
+
+    <h3>De tu nekrito 🖤</h3>
+
+    <button onclick="next(6)">Ver más 💖</button>
+  </section>
+
+  <!-- COLLAGE -->
+  <section class="screen collage" id="s6">
+    <h2>Nosotros 💖</h2>
+
+    <div class="grid">
+      <img src="img/img1.jpeg">
+      <img src="img/img8.jpeg">
+      <img src="img/img3.jpeg">
+      <img src="img/img5.jpeg">
+      <img src="img/img4.jpeg">
+      <img src="img/img6.jpeg">
+      <img src="img/img7.jpeg">
+      <img src="img/img2.jpeg">
+      <img src="img/img9.jpeg">
+    </div>
+
+    <p class="final-text">teaam0, ya no me pegues me duele mi brazo</p>
+  </section>
+
+</div>
+
+<audio id="music" src="music.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
